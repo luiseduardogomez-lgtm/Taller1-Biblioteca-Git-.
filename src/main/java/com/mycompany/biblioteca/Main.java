@@ -1,16 +1,13 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
-
 package com.mycompany.biblioteca;
 
-/**
- *
- * @author ESTUDIANTES
- */
-public class Main {
+import java.util.ArrayList; 
+import java.util.Scanner; 
 
-    public static void main(String[] args) {
-        System.out.println("Hello World!");
-    }
-}
+public class Main { 
+    
+static ArrayList<Cliente> clientes = new ArrayList<>(); 
+static Scanner sc = new Scanner(System.in); 
+public static void main(String[] args) { 
+// Aquí irá el menú (Fase 8) 
+} 
+} 
